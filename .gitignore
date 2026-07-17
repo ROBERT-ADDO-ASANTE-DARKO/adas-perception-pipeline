@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Model weights & compiled engines
+*.pt
+*.pth
+*.onnx
+*.engine
+*.trt
+*.wts
+
+# Depth caches & point clouds (regeneratable)
+*_depths.pkl
+*.pkl
+*.ply
+
+# Dataset frames and large precomputed priors
+kitti_stages/*/frames/
+kitti_stages/*/frames_left/
+kitti_stages/*/frames_right/
+kitti_stages/*/*.npz
+
+# Run outputs
+test_policy/
+output/
+logs/
+debug_visualizations/
+calibration_output/
+clrernet_collision_comparison/
+collision_comparison/
+seg_comparison/
+test_da3_ma_output/
+
+# Large video files
+*.mp4
+
+# Large log files
+depth_log.csv
+
+# Third-party papers
+Zhang_TALO_*.pdf
+
+# TensorBoard
+tb_*/
+
+# Misc
+.DS_Store
+*.egg-info/
+dist/
+build/
