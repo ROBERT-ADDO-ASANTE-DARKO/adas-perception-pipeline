@@ -176,7 +176,7 @@ print("\n── Full SAM2 pipeline with TRT encoder ─────────�
 full_model.image_encoder = trt_encoder
 print("  TRT encoder hot-swapped into SAM2Model.")
 print(f"  Engine path for integration: {ENGINE_PATH}")
-print("\nDone. To use in lane_change_perception5.py:")
+print("\nDone. To use in lane_change_perception.py:")
 print("  Replace:  sam_model = SAM('sam2_s.pt')")
 print("  With:     sam_model = SAM('sam2_s.pt')")
 print("            sam_model.model.image_encoder = TRTEncoderWrapper('sam2_s_encoder.engine')")

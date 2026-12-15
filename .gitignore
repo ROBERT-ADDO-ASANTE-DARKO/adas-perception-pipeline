@@ -1,54 +1,32 @@
 # Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
+*.py[cod]
+*.egg-info/
+.DS_Store
 
-# Model weights & compiled engines
+# Model weights and compiled engines
 *.pt
 *.pth
+*.t7
 *.onnx
 *.engine
 *.trt
 *.wts
 
-# Depth caches & point clouds (regeneratable)
-*_depths.pkl
+# Depth caches and point clouds
 *.pkl
+*.npz
 *.ply
 
-# Dataset frames and large precomputed priors
-kitti_stages/*/frames/
-kitti_stages/*/frames_left/
-kitti_stages/*/frames_right/
-kitti_stages/*/*.npz
-
-# Run outputs
-test_policy/
+# Video and run outputs (dashcam footage stays out of the repo)
+*.mp4
+*.avi
+*.mov
+runs/
 output/
-logs/
-debug_visualizations/
 calibration_output/
 clrernet_collision_comparison/
 collision_comparison/
 seg_comparison/
-test_da3_ma_output/
-
-# Large video files
-*.mp4
-
-# Large log files
 depth_log.csv
-
-# Third-party papers
-Zhang_TALO_*.pdf
-
-# TensorBoard
-tb_*/
-
-# Misc
-.DS_Store
-*.egg-info/
-dist/
-build/
+*_log.csv

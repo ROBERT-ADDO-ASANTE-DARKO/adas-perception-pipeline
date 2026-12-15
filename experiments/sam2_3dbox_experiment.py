@@ -37,8 +37,8 @@ from transformers import DPTFeatureExtractor, DPTForDepthEstimation
 from ultralytics.models.sam import SAM   # type: ignore[attr-defined]
 from ultralytics.models.yolo import YOLO # type: ignore[attr-defined]
 
-# ── Inline dependencies from lane_change_perception5 ─────────────────────────
-REPO = Path(__file__).resolve().parent
+# ── Inline dependencies from lane_change_perception ─────────────────────────
+REPO = Path(__file__).resolve().parent.parent  # repo root
 
 class YawKalman:
     def __init__(self):
@@ -70,7 +70,7 @@ class PositionKalman:
 
 # Import only BBox3DEstimator by surgically exec-ing just the class block
 import ast, textwrap
-_src = Path(REPO / "lane_change_perception5.py").read_text()
+_src = Path(REPO / "lane_change_perception.py").read_text()
 _tree = ast.parse(_src)
 _cls_node = next(n for n in ast.walk(_tree)
                  if isinstance(n, ast.ClassDef) and n.name == "Stabilized3DBoundingBox")

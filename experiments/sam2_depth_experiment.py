@@ -15,9 +15,9 @@ from transformers import DPTFeatureExtractor, DPTForDepthEstimation
 import torch.nn.functional as F
 
 # ── Config ────────────────────────────────────────────────────────────────────
-VIDEO_PATH   = Path(__file__).parent / "highway_drive.mp4"
-YOLO_WEIGHTS = Path(__file__).parent / "yolo11n.pt"
-SAM_WEIGHTS  = Path(__file__).parent / "sam2_s.pt"
+VIDEO_PATH   = Path(__file__).resolve().parent.parent / "highway_drive.mp4"
+YOLO_WEIGHTS = Path(__file__).resolve().parent.parent / "yolo11n.pt"
+SAM_WEIGHTS  = Path(__file__).resolve().parent.parent / "sam2_s.pt"
 N_FRAMES     = 5
 VEHICLE_CLASSES = {2: "car", 3: "motorcycle", 5: "bus", 7: "truck"}
 DEVICE = "cuda" if torch.cuda.is_available() else "cpu"

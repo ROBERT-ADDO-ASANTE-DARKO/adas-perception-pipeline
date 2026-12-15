@@ -41,10 +41,10 @@ from ultralytics.models.sam import SAM   # type: ignore[attr-defined]
 from ultralytics.models.yolo import YOLO # type: ignore[attr-defined]
 
 # ── Config ────────────────────────────────────────────────────────────────────
-VIDEO_PATH   = Path(__file__).parent / "video-1749239504000-outside.mp4"
-YOLO_WEIGHTS = Path(__file__).parent / "yolo11n.pt"
-SAM_WEIGHTS  = Path(__file__).parent / "sam2_s.pt"
-OUT_DIR      = Path(__file__).parent / "collision_comparison"
+VIDEO_PATH   = Path(__file__).resolve().parent.parent / "video-1749239504000-outside.mp4"
+YOLO_WEIGHTS = Path(__file__).resolve().parent.parent / "yolo11n.pt"
+SAM_WEIGHTS  = Path(__file__).resolve().parent.parent / "sam2_s.pt"
+OUT_DIR      = Path(__file__).resolve().parent.parent / "collision_comparison"
 # Manually selected dense-traffic frames (from edge-density scan)
 TARGET_FRAMES = [1035, 1080, 1170, 2340, 2430]
 VEHICLE_CLS  = {2: "car", 3: "motorcycle", 5: "bus", 7: "truck"}

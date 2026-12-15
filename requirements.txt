@@ -1,0 +1,29 @@
+# Core ------------------------------------------------------------------------
+torch>=2.1
+torchvision>=0.16
+numpy
+opencv-python>=4.8
+Pillow
+PyYAML
+scipy
+pandas
+matplotlib
+seaborn
+tqdm
+psutil
+requests
+thop
+easydict            # DeepSORT config parser
+
+# Models ----------------------------------------------------------------------
+ultralytics>=8.3    # YOLO26 detector / YOLO26-seg, SAM 2
+transformers        # Intel DPT depth backend
+huggingface_hub     # Depth Anything V2 weights
+open3d              # point cloud export
+
+# Optional: Depth Anything 3 (default depth backend)
+#   pip install git+https://github.com/ByteDance-Seed/Depth-Anything-3
+# Optional: CLRerNet lane backend
+#   pip install openmim && mim install mmcv==2.1.0 mmengine==0.10.5 mmdet==3.3.0
+# Optional: TensorRT acceleration (tools/)
+#   tensorrt, onnx, onnxruntime-gpu

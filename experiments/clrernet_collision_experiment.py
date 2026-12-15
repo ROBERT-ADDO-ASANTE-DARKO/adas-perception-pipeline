@@ -30,7 +30,7 @@ import torch
 from PIL import Image
 
 # ── paths ─────────────────────────────────────────────────────────────────────
-_YOLOV9  = Path(__file__).resolve().parent
+_YOLOV9  = Path(__file__).resolve().parent.parent  # repo root
 _ROOT    = _YOLOV9.parent
 _CLRNET  = _ROOT / "CLRerNet"
 
@@ -67,7 +67,7 @@ THREAT_COLORS = {
 
 
 # ══════════════════════════════════════════════════════════════════════════════
-# 1 — CLRerNet (standalone, no import from lane_change_perception5.py)
+# 1 — CLRerNet (standalone, no import from lane_change_perception.py)
 # ══════════════════════════════════════════════════════════════════════════════
 def _patch_mmengine_duplicates():
     try:
